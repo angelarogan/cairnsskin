@@ -1,6 +1,6 @@
-# Top searches this week: 2026-12-05
+# Top searches this week: 2026-12-06
 
-Rolling 7-day window ending today, from 302 distinct queries seen. Queries with no article yet are open content ideas; queries that already have one are ready to repurpose as an Instagram post linking back to that page.
+Rolling 7-day window ending today, from 307 distinct queries seen. Queries with no article yet are open content ideas; queries that already have one are ready to repurpose as an Instagram post linking back to that page.
 
 | # | Query | Source | Score | Article |
 |---:|---|---|---:|---|
@@ -11,6 +11,6 @@ Rolling 7-day window ending today, from 302 distinct queries seen. Queries with 
 | 5 | rejuran treatment | search_console | 30.2 | rejuran |
 | 6 | microneedling cairns | search_console | 27.4 | _none yet_ |
 | 7 | cairns facials | search_console | 22.4 | _none yet_ |
-| 8 | laser clinics cairns central | search_console | 20.5 | _none yet_ |
-| 9 | 07 4015 2917 | search_console | 20.3 | _none yet_ |
-| 10 | skin needling cairns | search_console | 18.7 | skin-needling |
+| 8 | 07 4015 2917 | search_console | 21.1 | _none yet_ |
+| 9 | aqua facial | search_console | 19.6 | _none yet_ |
+| 10 | skin needling cairns | search_console | 18.9 | skin-needling |
