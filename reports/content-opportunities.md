@@ -1,18 +1,18 @@
-# Content opportunities: 2026-12-12
+# Content opportunities: 2026-12-13
 
-319 queries analysed, 106 not yet covered by existing content.
+318 queries analysed, 104 not yet covered by existing content.
 
 ## Top opportunities
 
 | Query | Source | Impressions | Position | Score |
 |---|---|---:|---:|---:|
-| facial cairns | search_console | 56 | 73.0 | 89.6 |
+| facial cairns | search_console | 56 | 73.2 | 89.6 |
 | bbl facial | search_console | 36 | 44.6 | 57.6 |
 | dermaplaning cairns | search_console | 32 | 55.7 | 51.2 |
 | laser clinics cairns | search_console | 24 | 40.2 | 38.4 |
-| microneedling cairns | search_console | 21 | 18.3 | 26.2 |
-| aqua facial | search_console | 19 | 16.0 | 22.4 |
-| bbl laser | search_console | 14 | 58.9 | 22.4 |
+| microneedling cairns | search_console | 25 | 21.8 | 33.8 |
+| bbl laser | search_console | 17 | 61.8 | 27.2 |
+| aqua facial | search_console | 20 | 17.1 | 24.2 |
 | 07 4015 2917 | search_console | 27 | 3.8 | 22.0 |
 | bio stimulation cairns | search_console | 18 | 14.8 | 20.6 |
 | cairns facials | search_console | 10 | 71.2 | 16.0 |
@@ -40,14 +40,14 @@
 | rejuran injection | rejuran |
 | skin care centre cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | rejuran cairns | rejuran |
-| fractional rf laser device | fractional-rf |
 | benefits of skin needling | skin-needling |
+| fractional rf laser device | fractional-rf |
 | skin needling for acne | does-skin-needling-help-acne-scarring |
 | rejuran for skin texture | what-is-rejuran |
 | what is skin needling | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | scar treatment cairns | what-to-avoid-on-skin-after-treatment-in-humidity |
-| skin treatments cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
-| rejuran skin therapy in cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | cairns clear skin | dermatologist-vs-cosmetic-skin-clinic-cairns |
+| skin treatments cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | skin needling | does-skin-needling-help-acne-scarring |
+| rejuran skin therapy in cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | laser hair removal cairns | is-laser-hair-removal-safe-on-tanned-skin |
