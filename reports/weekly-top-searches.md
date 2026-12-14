@@ -1,6 +1,6 @@
-# Top searches this week: 2026-12-13
+# Top searches this week: 2026-12-14
 
-Rolling 7-day window ending today, from 342 distinct queries seen. Queries with no article yet are open content ideas; queries that already have one are ready to repurpose as an Instagram post linking back to that page.
+Rolling 7-day window ending today, from 334 distinct queries seen. Queries with no article yet are open content ideas; queries that already have one are ready to repurpose as an Instagram post linking back to that page.
 
 | # | Query | Source | Score | Article |
 |---:|---|---|---:|---|
@@ -12,5 +12,5 @@ Rolling 7-day window ending today, from 342 distinct queries seen. Queries with 
 | 6 | rejuran treatment | search_console | 31.5 | rejuran |
 | 7 | bbl laser | search_console | 27.2 | _none yet_ |
 | 8 | aqua facial | search_console | 24.2 | _none yet_ |
-| 9 | 07 4015 2917 | search_console | 22.0 | _none yet_ |
-| 10 | skin needling cairns | search_console | 21.2 | skin-needling |
+| 9 | skin needling cairns | search_console | 22.3 | skin-needling |
+| 10 | 07 4015 2917 | search_console | 22.0 | _none yet_ |

@@ -1,4 +1,4 @@
-# Content opportunities: 2026-12-13
+# Content opportunities: 2026-12-14
 
 318 queries analysed, 104 not yet covered by existing content.
 
@@ -6,11 +6,11 @@
 
 | Query | Source | Impressions | Position | Score |
 |---|---|---:|---:|---:|
-| facial cairns | search_console | 56 | 73.2 | 89.6 |
+| facial cairns | search_console | 56 | 73.3 | 89.6 |
 | bbl facial | search_console | 36 | 44.6 | 57.6 |
-| dermaplaning cairns | search_console | 32 | 55.7 | 51.2 |
+| dermaplaning cairns | search_console | 32 | 55.4 | 51.2 |
 | laser clinics cairns | search_console | 24 | 40.2 | 38.4 |
-| microneedling cairns | search_console | 25 | 21.8 | 33.8 |
+| microneedling cairns | search_console | 24 | 22.0 | 32.7 |
 | bbl laser | search_console | 17 | 61.8 | 27.2 |
 | aqua facial | search_console | 20 | 17.1 | 24.2 |
 | 07 4015 2917 | search_console | 27 | 3.8 | 22.0 |
@@ -23,9 +23,9 @@
 | cairns facial | search_console | 8 | 58.2 | 12.8 |
 | bbl treatment | search_console | 7 | 67.1 | 11.2 |
 | dermal therapist vs dermatologist | search_console | 7 | 76.0 | 11.2 |
-| facials in cairns | search_console | 7 | 73.3 | 11.2 |
 | how do i figure out my main skin concern | search_console | 7 | 25.9 | 10.3 |
 | dermal clinician vs dermatologist | search_console | 6 | 70.8 | 9.6 |
+| facials in cairns | search_console | 6 | 74.5 | 9.6 |
 
 ## Already covered (for reference, not new opportunities)
 
@@ -37,8 +37,8 @@
 | skin treatment cairns | what-to-avoid-on-skin-after-treatment-in-humidity |
 | skin care cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | aquafacial | aquafacial-vs-microdermabrasion |
-| rejuran injection | rejuran |
 | skin care centre cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
+| rejuran injection | rejuran |
 | rejuran cairns | rejuran |
 | benefits of skin needling | skin-needling |
 | fractional rf laser device | fractional-rf |
