@@ -1,17 +1,17 @@
-# Content opportunities: 2026-12-14
+# Content opportunities: 2026-12-16
 
-318 queries analysed, 104 not yet covered by existing content.
+321 queries analysed, 105 not yet covered by existing content.
 
 ## Top opportunities
 
 | Query | Source | Impressions | Position | Score |
 |---|---|---:|---:|---:|
-| facial cairns | search_console | 56 | 73.3 | 89.6 |
+| facial cairns | search_console | 55 | 73.6 | 88.0 |
 | bbl facial | search_console | 36 | 44.6 | 57.6 |
-| dermaplaning cairns | search_console | 32 | 55.4 | 51.2 |
-| laser clinics cairns | search_console | 24 | 40.2 | 38.4 |
+| dermaplaning cairns | search_console | 31 | 54.9 | 49.6 |
+| laser clinics cairns | search_console | 26 | 37.8 | 41.6 |
 | microneedling cairns | search_console | 24 | 22.0 | 32.7 |
-| bbl laser | search_console | 17 | 61.8 | 27.2 |
+| bbl laser | search_console | 19 | 62.8 | 30.4 |
 | aqua facial | search_console | 20 | 17.1 | 24.2 |
 | 07 4015 2917 | search_console | 27 | 3.8 | 22.0 |
 | bio stimulation cairns | search_console | 18 | 14.8 | 20.6 |
@@ -24,8 +24,8 @@
 | bbl treatment | search_console | 7 | 67.1 | 11.2 |
 | dermal therapist vs dermatologist | search_console | 7 | 76.0 | 11.2 |
 | how do i figure out my main skin concern | search_console | 7 | 25.9 | 10.3 |
+| laser clinics cairns central | search_console | 7 | 22.7 | 9.7 |
 | dermal clinician vs dermatologist | search_console | 6 | 70.8 | 9.6 |
-| facials in cairns | search_console | 6 | 74.5 | 9.6 |
 
 ## Already covered (for reference, not new opportunities)
 
@@ -37,12 +37,12 @@
 | skin treatment cairns | what-to-avoid-on-skin-after-treatment-in-humidity |
 | skin care cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | aquafacial | aquafacial-vs-microdermabrasion |
-| skin care centre cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | rejuran injection | rejuran |
+| skin care centre cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | rejuran cairns | rejuran |
 | benefits of skin needling | skin-needling |
-| fractional rf laser device | fractional-rf |
 | skin needling for acne | does-skin-needling-help-acne-scarring |
+| fractional rf laser device | fractional-rf |
 | rejuran for skin texture | what-is-rejuran |
 | what is skin needling | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | scar treatment cairns | what-to-avoid-on-skin-after-treatment-in-humidity |
