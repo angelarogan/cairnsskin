@@ -1,17 +1,17 @@
 # Content opportunities: 2026-12-16
 
-321 queries analysed, 105 not yet covered by existing content.
+327 queries analysed, 109 not yet covered by existing content.
 
 ## Top opportunities
 
 | Query | Source | Impressions | Position | Score |
 |---|---|---:|---:|---:|
-| facial cairns | search_console | 55 | 73.6 | 88.0 |
+| facial cairns | search_console | 56 | 74.0 | 89.6 |
 | bbl facial | search_console | 36 | 44.6 | 57.6 |
-| dermaplaning cairns | search_console | 31 | 54.9 | 49.6 |
+| dermaplaning cairns | search_console | 32 | 54.7 | 51.2 |
 | laser clinics cairns | search_console | 26 | 37.8 | 41.6 |
-| microneedling cairns | search_console | 24 | 22.0 | 32.7 |
-| bbl laser | search_console | 19 | 62.8 | 30.4 |
+| microneedling cairns | search_console | 26 | 21.0 | 34.6 |
+| bbl laser | search_console | 21 | 64.0 | 33.6 |
 | aqua facial | search_console | 20 | 17.1 | 24.2 |
 | 07 4015 2917 | search_console | 27 | 3.8 | 22.0 |
 | bio stimulation cairns | search_console | 18 | 14.8 | 20.6 |
@@ -37,8 +37,8 @@
 | skin treatment cairns | what-to-avoid-on-skin-after-treatment-in-humidity |
 | skin care cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | aquafacial | aquafacial-vs-microdermabrasion |
-| rejuran injection | rejuran |
 | skin care centre cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
+| rejuran injection | rejuran |
 | rejuran cairns | rejuran |
 | benefits of skin needling | skin-needling |
 | skin needling for acne | does-skin-needling-help-acne-scarring |
@@ -48,6 +48,6 @@
 | scar treatment cairns | what-to-avoid-on-skin-after-treatment-in-humidity |
 | cairns clear skin | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | skin treatments cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
-| skin needling | does-skin-needling-help-acne-scarring |
 | rejuran skin therapy in cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
+| skin needling | does-skin-needling-help-acne-scarring |
 | laser hair removal cairns | is-laser-hair-removal-safe-on-tanned-skin |
