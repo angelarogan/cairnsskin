@@ -1,6 +1,6 @@
-# Content opportunities: 2026-12-16
+# Content opportunities: 2026-12-17
 
-327 queries analysed, 109 not yet covered by existing content.
+326 queries analysed, 109 not yet covered by existing content.
 
 ## Top opportunities
 
@@ -48,6 +48,6 @@
 | scar treatment cairns | what-to-avoid-on-skin-after-treatment-in-humidity |
 | cairns clear skin | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | skin treatments cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
-| rejuran skin therapy in cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | skin needling | does-skin-needling-help-acne-scarring |
+| rejuran skin therapy in cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | laser hair removal cairns | is-laser-hair-removal-safe-on-tanned-skin |
