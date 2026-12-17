@@ -1,4 +1,4 @@
-# Content opportunities: 2026-12-17
+# Content opportunities: 2026-12-18
 
 326 queries analysed, 109 not yet covered by existing content.
 
@@ -6,14 +6,14 @@
 
 | Query | Source | Impressions | Position | Score |
 |---|---|---:|---:|---:|
-| facial cairns | search_console | 56 | 74.0 | 89.6 |
+| facial cairns | search_console | 57 | 73.9 | 91.2 |
 | bbl facial | search_console | 36 | 44.6 | 57.6 |
-| dermaplaning cairns | search_console | 32 | 54.7 | 51.2 |
-| laser clinics cairns | search_console | 26 | 37.8 | 41.6 |
+| dermaplaning cairns | search_console | 34 | 54.7 | 54.4 |
+| laser clinics cairns | search_console | 25 | 38.8 | 40.0 |
+| bbl laser | search_console | 22 | 64.5 | 35.2 |
 | microneedling cairns | search_console | 26 | 21.0 | 34.6 |
-| bbl laser | search_console | 21 | 64.0 | 33.6 |
 | aqua facial | search_console | 20 | 17.1 | 24.2 |
-| 07 4015 2917 | search_console | 27 | 3.8 | 22.0 |
+| 07 4015 2917 | search_console | 28 | 3.9 | 22.8 |
 | bio stimulation cairns | search_console | 18 | 14.8 | 20.6 |
 | cairns facials | search_console | 10 | 71.2 | 16.0 |
 | cairns laser | search_console | 9 | 55.0 | 14.4 |
