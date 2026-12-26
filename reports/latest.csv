@@ -1,47 +1,48 @@
 query,source,impressions,clicks,ctr,position,already_covered,matched_slug,score
-bbl treatment,search_console,68,0,0,71.03,False,,108.8
-bbl laser,search_console,58,0,0,72.91,False,,92.8
-facial cairns,search_console,56,0,0,73.98,False,,89.6
-dermaplaning cairns,search_console,42,0,0,54.19,False,,67.2
+bbl treatment,search_console,69,0,0,71.07,False,,110.4
+bbl laser,search_console,61,0,0,73.08,False,,97.6
+facial cairns,search_console,55,0,0,73.89,False,,88.0
+dermaplaning cairns,search_console,43,0,0,54.21,False,,68.8
 bbl facial,search_console,37,0,0,43.41,False,,59.2
 laser clinics cairns,search_console,23,0,0,44.04,False,,36.8
+bbl skin therapy,search_console,21,0,0,72.62,False,,33.6
 microneedling cairns,search_console,25,0,0,21.44,False,,33.58
 bbl treatments,search_console,20,0,0,83.15,False,,32.0
-bbl skin therapy,search_console,19,0,0,71.89,False,,30.4
-rejuran treatment,search_console,189,0,0,31.23,True,rejuran,30.24
+rejuran treatment,search_console,187,0,0,30.53,True,rejuran,29.92
+skin needling cairns,search_console,176,1,0.0057,28.24,True,skin-needling,26.63
 07 4015 2917,search_console,32,0,0,3.81,False,,26.06
-skin needling cairns,search_console,174,1,0.0057,27.67,True,skin-needling,26.02
 aqua facial,search_console,20,0,0,17.05,False,,24.23
 bio stimulation cairns,search_console,18,0,0,14.83,False,,20.61
-skin needling benefits,search_console,126,0,0,62.87,True,skin-needling,20.16
-skin treatment cairns,search_console,126,0,0,65.86,True,what-to-avoid-on-skin-after-treatment-in-humidity,20.16
-skin care cairns,search_console,115,0,0,64.4,True,dermatologist-vs-cosmetic-skin-clinic-cairns,18.4
-skin care centre cairns,search_console,108,0,0,67.78,True,dermatologist-vs-cosmetic-skin-clinic-cairns,17.28
+skin treatment cairns,search_console,128,0,0,66.52,True,what-to-avoid-on-skin-after-treatment-in-humidity,20.48
+skin needling benefits,search_console,127,0,0,62.86,True,skin-needling,20.32
+skin care cairns,search_console,117,0,0,64.39,True,dermatologist-vs-cosmetic-skin-clinic-cairns,18.72
+skin care centre cairns,search_console,111,0,0,67.94,True,dermatologist-vs-cosmetic-skin-clinic-cairns,17.76
 aquafacial,search_console,146,0,0,10.66,True,aquafacial-vs-microdermabrasion,14.89
 bbl skin rejuvenation,search_console,9,0,0,82.33,False,,14.4
 dermal therapist vs dermatologist,search_console,9,0,0,77,False,,14.4
+skin consult,search_console,9,0,0,94,False,,14.4
 aqua facial benefits,search_console,14,0,0,7.71,False,,13.04
 cairns facials,search_console,8,0,0,72.5,False,,12.8
 facials cairns,search_console,8,0,0,71,False,,12.8
-skin consult,search_console,8,0,0,93.88,False,,12.8
 rejuran injection,search_console,78,0,0,55.91,True,rejuran,12.48
-benefits of skin needling,search_console,70,0,0,66.2,True,skin-needling,11.2
+benefits of skin needling,search_console,72,0,0,66.53,True,skin-needling,11.52
 cairns facial,search_console,7,0,0,57.71,False,,11.2
 cairns laser,search_console,7,0,0,55.57,False,,11.2
 capillary dilation,search_console,7,0,0,55.71,False,,11.2
 laser clinics australia cairns,search_console,7,0,0,44.29,False,,11.2
-rejuran cairns,search_console,101,0,0,11.85,True,rejuran,10.66
+rejuran cairns,search_console,100,0,0,11.86,True,rejuran,10.56
 how do i figure out my main skin concern,search_console,7,0,0,25.86,False,,10.33
 laser clinics cairns central,search_console,7,0,0,22.71,False,,9.67
 dermal clinician vs dermatologist,search_console,6,0,0,70.83,False,,9.6
 facials in cairns,search_console,6,0,0,74.5,False,,9.6
 skin clinics earlville,search_console,6,0,0,77.5,False,,9.6
+skin treatments,search_console,60,0,0,77.55,True,cosmetic-grade-facials,9.6
 polynucleotide injection,search_console,7,0,0,22.14,False,,9.55
 what is aqua facial,search_console,10,0,0,8,False,,9.4
 what is an aqua facial,search_console,9,0,0,9.44,False,,8.85
 injectables cairns,search_console,7,0,0,17.14,False,,8.5
 skin needling for acne,search_console,53,0,0,77.04,True,does-skin-needling-help-acne-scarring,8.48
-skin treatments,search_console,52,0,0,76.88,True,cosmetic-grade-facials,8.32
+bbl skin treatment,search_console,50,0,0,70.48,True,what-to-avoid-on-skin-after-treatment-in-humidity,8.0
 bbl face treatment,search_console,5,0,0,36.8,False,,8.0
 capillary dilatation,search_console,5,0,0,55.8,False,,8.0
 laser cairns,search_console,5,0,0,60.2,False,,8.0
@@ -49,7 +50,6 @@ dermatology cairns,search_console,8,0,0,9.25,False,,7.82
 rejuran for skin texture,search_console,47,0,0,40.81,True,what-is-rejuran,7.52
 fractional rf laser device,search_console,43,0,0,40.16,True,fractional-rf,6.88
 bbl cairns,search_console,8,0,0,5,False,,6.8
-bbl skin treatment,search_console,41,0,0,70.51,True,what-to-avoid-on-skin-after-treatment-in-humidity,6.56
 anti wrinkle injections cairns,search_console,4,0,0,32.25,False,,6.4
 led therapy for sensitive skin,search_console,4,0,0,70.25,False,,6.4
 pdrn injection,search_console,4,0,0,96.75,False,,6.4
@@ -61,25 +61,26 @@ redness on face,search_console,5,0,0,16.6,False,,5.99
 skin treatments cairns,search_console,37,0,0,49.59,True,dermatologist-vs-cosmetic-skin-clinic-cairns,5.92
 laser clinics bbl,search_console,6,0,0,8.5,False,,5.73
 bbl corrective,search_console,4,0,0,23,False,,5.56
-skin needling,search_console,32,0,0,29.5,True,does-skin-needling-help-acne-scarring,5.07
+skin needling,search_console,34,0,0,29.26,True,does-skin-needling-help-acne-scarring,5.37
+bbl laser treatment,search_console,33,0,0,78.94,True,capillary-reduction,5.28
 sebum plug,search_console,4,0,0,18,False,,4.96
-bbl laser treatment,search_console,30,0,0,79.4,True,capillary-reduction,4.8
+rejuran skin therapy in cairns,search_console,50,0,0,9.18,True,dermatologist-vs-cosmetic-skin-clinic-cairns,4.88
 best facial cairns,search_console,3,0,0,50.33,False,,4.8
 cairns clear skin,search_console,30,0,0,43.63,True,dermatologist-vs-cosmetic-skin-clinic-cairns,4.8
-rejuran skin therapy in cairns,search_console,48,0,0,9.17,True,dermatologist-vs-cosmetic-skin-clinic-cairns,4.68
-dilated capillaries,search_console,29,0,0,53.9,True,dilated-capillaries,4.64
+dilated capillaries,search_console,30,0,0,54.23,True,dilated-capillaries,4.8
+skin alert,search_console,3,0,0,77.67,False,,4.8
 laser hair removal cairns,search_console,28,0,0,33.46,True,is-laser-hair-removal-safe-on-tanned-skin,4.48
+what is a bbl treatment,search_console,28,0,0,59.46,True,what-if-pigmentation-treatment-makes-it-worse,4.48
 broken capillary,search_console,4,0,0,13.5,False,,4.42
-what is a bbl treatment,search_console,26,0,0,58.62,True,what-if-pigmentation-treatment-makes-it-worse,4.16
+bbl therapy,search_console,27,0,0,70.3,True,led-light-therapy,4.32
 laser cairns central,search_console,3,0,0,22.33,False,,4.11
+bbl light treatment,search_console,25,0,0,80.6,True,bbl,4.0
 uneven skin tone,search_console,25,0,0,87.48,True,pigmentation,4.0
 rejuran skin treatment,search_console,25,0,0,28.52,True,rejuran,3.89
-bbl light treatment,search_console,22,0,0,80.36,True,bbl,3.52
-bbl therapy,search_console,21,0,0,68.57,True,led-light-therapy,3.36
+what is bbl treatment,search_console,23,0,0,76.13,True,what-if-pigmentation-treatment-makes-it-worse,3.68
+broadband light laser treatment,search_console,22,0,0,72.64,True,bbl,3.52
 rf fractional lasers,search_console,21,0,0,51.76,True,fractional-rf,3.36
-what is bbl treatment,search_console,21,0,0,77.19,True,what-if-pigmentation-treatment-makes-it-worse,3.36
 broadband laser,search_console,2,0,0,68,False,,3.2
-broadband light laser treatment,search_console,20,0,0,72.9,True,bbl,3.2
 cairns dermatology,search_console,2,0,0,53.5,False,,3.2
 cairns skin clinic,search_console,20,0,0,59.45,True,dermatologist-vs-cosmetic-skin-clinic-cairns,3.2
 fractional rf lasers,search_console,20,0,0,58.15,True,fractional-rf,3.2
@@ -87,7 +88,6 @@ men facials,search_console,2,0,0,84.5,False,,3.2
 redness on cheeks,search_console,2,0,0,99.5,False,,3.2
 skin clinics cairns,search_console,20,0,0,63.4,True,dermatologist-vs-cosmetic-skin-clinic-cairns,3.2
 skin consultation,search_console,2,0,0,64,False,,3.2
-surgical needling,search_console,2,0,0,68,False,,3.2
 wrinkle reduction cairns,search_console,2,0,0,55,False,,3.2
 laser clinic cairns central,search_console,22,0,0,24.68,True,dermatologist-vs-cosmetic-skin-clinic-cairns,3.17
 laser clinics australia cairns central,search_console,2,0,0,28,False,,3.08
@@ -95,28 +95,31 @@ skin needling for acne scars,search_console,19,0,0,65.63,True,does-skin-needling
 what is capillary dilation,search_console,2,0,0,26.5,False,,2.99
 skin discoloration face,search_console,2,0,0,25,False,,2.9
 bbl facial treatment,search_console,18,0,0,64.78,True,capillary-reduction,2.88
+bbl light therapy,search_console,17,0,0,78.71,True,led-light-therapy,2.72
 laser clinic cairns,search_console,17,0,0,65.12,True,dermatologist-vs-cosmetic-skin-clinic-cairns,2.72
 bbl laser clinic,search_console,3,0,0,6.33,False,,2.67
 laser clinic bbl,search_console,3,0,0,6,False,,2.64
 bbl sunshine coast,search_console,2,0,0,20.5,False,,2.63
+broadband light skin treatment,search_console,15,0,0,72.93,True,bbl,2.4
 cairns skin centre,search_console,15,0,0,52.47,True,dermatologist-vs-cosmetic-skin-clinic-cairns,2.4
 skin discoloration on face,search_console,2,0,0,16.5,False,,2.39
-bbl light therapy,search_console,14,0,0,79.36,True,led-light-therapy,2.24
+skin treatment,search_console,14,0,0,60.86,True,what-to-avoid-on-skin-after-treatment-in-humidity,2.24
 polynucleotides perth,search_console,2,0,0,13.5,False,,2.21
 what is aqua facial treatment,search_console,16,0,0,22.31,True,what-if-pigmentation-treatment-makes-it-worse,2.19
 bbl broadband light,search_console,13,0,0,35.08,True,bbl,2.08
 facial bbl treatment,search_console,13,0,0,49.23,True,capillary-reduction,2.08
 rejuran scar,search_console,13,0,0,41.69,True,rejuran,2.08
 rf fractional laser device,search_console,13,0,0,42.62,True,fractional-rf,2.08
-skin treatment,search_console,13,0,0,61.15,True,what-to-avoid-on-skin-after-treatment-in-humidity,2.08
+what is broadband light,search_console,13,0,0,82.46,True,bbl,2.08
 bbl treatment north shore,search_console,2,0,0,11,False,,2.06
 salmon sperm injection,search_console,2,0,0,10,False,,2.0
-broadband light skin treatment,search_console,12,0,0,72.5,True,bbl,1.92
+broadband light treatment,search_console,12,0,0,73.33,True,bbl,1.92
 cairns skin care,search_console,12,0,0,64.75,True,dermatologist-vs-cosmetic-skin-clinic-cairns,1.92
-what is broadband light,search_console,12,0,0,83,True,bbl,1.92
+skin care treatment,search_console,12,0,0,55,True,what-to-avoid-on-skin-after-treatment-in-humidity,1.92
 polynucleotides,search_console,2,0,0,8.5,False,,1.91
 facial bbl laser,search_console,11,0,0,73.36,True,capillary-reduction,1.76
 skin clinic cairns,search_console,11,0,0,67.27,True,dermatologist-vs-cosmetic-skin-clinic-cairns,1.76
+uneven pigmentation,search_console,11,0,0,82.64,True,pigmentation,1.76
 what is broadband light therapy,search_console,11,0,0,88,True,bbl,1.76
 experienced dermal filler specialists in cairns,search_console,2,0,0,5.5,False,,1.73
 bbl laser gold coast,search_console,2,0,0,5,False,,1.7
@@ -124,7 +127,6 @@ affordable anti-wrinkle treatments in cairns,search_console,1,0,0,67,False,,1.6
 bbl skin,search_console,1,0,0,70,False,,1.6
 beauty treatments cairns,search_console,1,0,0,88,False,,1.6
 botox cairns price,search_console,1,0,0,52,False,,1.6
-broadband light treatment,search_console,10,0,0,71,True,bbl,1.6
 busted capillaries,search_console,1,0,0,56,False,,1.6
 cairns laser clinics,search_console,1,0,0,71,False,,1.6
 darker skin,search_console,1,0,0,82,False,,1.6
@@ -147,13 +149,10 @@ rf fractional machines,search_console,10,0,0,46.1,True,fractional-rf,1.6
 rosacea in chest,search_console,1,0,0,66,False,,1.6
 rosacea types,search_console,1,0,0,42,False,,1.6
 sensitive skin vs rosacea,search_console,1,0,0,93,False,,1.6
-skin alert,search_console,1,0,0,76,False,,1.6
-skin care treatment,search_console,10,0,0,56.4,True,what-to-avoid-on-skin-after-treatment-in-humidity,1.6
 skin coloured,search_console,1,0,0,71,False,,1.6
+surgical needling,search_console,1,0,0,63,False,,1.6
 treated skin,search_console,1,0,0,64,False,,1.6
 type 2 rosacea,search_console,1,0,0,96,False,,1.6
-uneven pigmentation,search_console,10,0,0,83.3,True,pigmentation,1.6
-what does skin needling do,search_console,10,0,0,83.5,True,does-skin-needling-help-acne-scarring,1.6
 sun damage evaluation queensland,search_console,1,0,0,25,False,,1.45
 bbl laser facial,search_console,9,0,0,75,True,capillary-reduction,1.44
 cairns skin cancer clinic,search_console,9,0,0,78.56,True,dermatologist-vs-cosmetic-skin-clinic-cairns,1.44
@@ -164,15 +163,17 @@ dermal fillers cairns,search_console,1,0,0,24,False,,1.42
 bbl face mask,search_console,1,0,0,23,False,,1.39
 skin discolouration on face,search_console,1,0,0,23,False,,1.39
 exosome cairns,search_console,1,0,0,20,False,,1.3
+what does skin needling do,search_console,8,0,0,86.38,True,does-skin-needling-help-acne-scarring,1.28
 rejuran adelaide,search_console,10,0,0,19.2,True,rejuran,1.28
 bbl for face,search_console,1,0,0,19,False,,1.27
 skinstitute,search_console,1,0,0,18,False,,1.24
+kleresca pigmentation treatment,search_console,8,0,0,26.38,True,can-i-get-pigmentation-treatment-with-a-tan,1.19
 rosacea face,search_console,1,0,0,14,False,,1.12
 laser hair removal on tanned skin,search_console,7,0,0,56.29,True,is-laser-hair-removal-safe-on-tanned-skin,1.12
 rejuran benefits,search_console,7,0,0,29.86,True,rejuran,1.12
 discoloration on face,search_console,1,0,0,13,False,,1.09
 acne marks,search_console,1,0,0,12,False,,1.06
-kleresca pigmentation treatment,search_console,7,0,0,26.71,True,can-i-get-pigmentation-treatment-with-a-tan,1.05
+cairns injectables,search_console,1,0,0,12,False,,1.06
 anti-wrinkle treatments cairns,search_console,1,0,0,11,False,,1.03
 auqafacial,search_console,1,0,0,11,False,,1.03
 bbl glow facial,search_console,1,0,0,11,False,,1.03
@@ -184,7 +185,6 @@ botox cairns,search_console,1,0,0,7,False,,0.91
 red skin condition,search_console,1,0,0,7,False,,0.91
 rosacea symptoms,search_console,1,0,0,7,False,,0.91
 telangiectasia treatment brisbane,search_console,1,0,0,7,False,,0.91
-microdermabrasion cairns,search_console,9,0,0,10.33,True,microdermabrasion,0.91
 clinical skin needling,search_console,9,0,0,10.11,True,does-skin-needling-help-acne-scarring,0.9
 rejuran skin benefits sydney,search_console,9,0,0,9.78,True,what-is-rejuran,0.89
 discolouration on face,search_console,1,0,0,6,False,,0.88
@@ -197,6 +197,7 @@ broken capillary on face,search_console,1,0,0,4,False,,0.82
 pdrn treatment near me,search_console,1,0,0,4,False,,0.82
 cairns laser hair removal,search_console,7,0,0,15,True,is-laser-hair-removal-safe-on-tanned-skin,0.8
 bbl laser facial treatment,search_console,5,0,0,82,True,capillary-reduction,0.8
+broad band light therapy,search_console,5,0,0,74.2,True,led-light-therapy,0.8
 clear skin cairns,search_console,5,0,0,44,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.8
 polynucleotide treatment,search_console,5,0,0,76,True,rejuran,0.8
 rejuran injections,search_console,5,0,0,85,True,rejuran,0.8
@@ -205,14 +206,16 @@ aquaderm facial,search_console,1,0,0,3,False,,0.79
 aquafirme facial before and after,search_console,1,0,0,3,False,,0.79
 aqua facial price,search_console,1,0,0,2,False,,0.76
 muéstrame ejemplos,search_console,1,0,0,1,False,,0.73
+microdermabrasion cairns,search_console,7,0,0,10.43,True,microdermabrasion,0.71
 what is aquafacial,search_console,7,0,0,8.14,True,aquafacial-vs-microdermabrasion,0.66
+cairns laser clinic,search_console,5,1,0.2,31,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.65
 bbl facial laser,search_console,4,0,0,80.25,True,capillary-reduction,0.64
 cosmetic facial treatment,search_console,4,0,0,76,True,capillary-reduction,0.64
 facial redness,search_console,4,0,0,80.75,True,redness-rosacea,0.64
 led light therapy for sensitive skin,search_console,4,0,0,87.75,True,bbl,0.64
 rejuran,search_console,4,0,0,34.75,True,what-is-rejuran,0.64
 skincare treatments,search_console,4,0,0,74.75,True,skinstitut,0.64
-broad band light therapy,search_console,3,0,0,81.67,True,led-light-therapy,0.48
+bbl laser for pigmentation,search_console,3,0,0,50,True,pigmentation,0.48
 broadband light,search_console,3,0,0,80,True,bbl,0.48
 broadband light therapy,search_console,3,0,0,66,True,bbl,0.48
 does rejuran work,search_console,3,0,0,56.67,True,rejuran,0.48
@@ -229,12 +232,9 @@ pigmentation treatment for darker skin tones,search_console,3,0,0,26.67,True,bbl
 cairns skin,search_console,8,1,0.125,4.62,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.43
 hydrafacial microdermabrasion,search_console,4,0,0,12.25,True,microdermabrasion,0.43
 laser hair removal treatment,search_console,3,0,0,21.67,True,is-laser-hair-removal-safe-on-tanned-skin,0.41
-cairns laser clinic,search_console,3,1,0.3333,33.33,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.39
-bbl laser for pigmentation,search_console,2,0,0,47,True,pigmentation,0.32
 cairns cosmetic clinic,search_console,2,0,0,63.5,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.32
 cosmetic doctor vs dermatologist,search_console,2,0,0,59.5,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.32
 dermatologist cairns,search_console,2,0,0,35.5,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.32
-difference between tan and pigmentation,search_console,2,0,0,74,True,pigmentation-vs-melasma,0.32
 difference between uneven skin tone and pigmentation,search_console,2,0,0,73,True,pigmentation,0.32
 dilated blood vessels,search_console,2,0,0,61,True,dilated-capillaries,0.32
 facial treatment,search_console,2,0,0,56,True,capillary-reduction,0.32
@@ -250,7 +250,6 @@ what are dilated capillaries,search_console,2,0,0,49,True,dilated-capillaries,0.
 what is rejuran treatment,search_console,2,0,0,65.5,True,what-if-pigmentation-treatment-makes-it-worse,0.32
 whats skin needling,search_console,2,0,0,84.5,True,does-skin-needling-help-acne-scarring,0.32
 why is my skin patchy after tanning,search_console,2,0,0,75.5,True,what-to-avoid-on-skin-after-treatment-in-humidity,0.32
-skin pigmentation removal austral,search_console,2,0,0,29,True,is-laser-hair-removal-safe-on-tanned-skin,0.31
 kleresca,search_console,3,0,0,11,True,what-is-kleresca-and-how-does-it-help-rosacea,0.31
 dermatologist cairns qld,search_console,3,0,0,10.67,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.31
 cairns dermatologist,search_console,2,0,0,24,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.28
@@ -258,6 +257,7 @@ microdermabrasion and facial,search_console,3,0,0,6.67,True,microdermabrasion,0.
 cairns cosmetic injectables,search_console,2,0,0,19.5,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.26
 rejuran canberra,search_console,2,0,0,8.5,True,rejuran,0.19
 skin needling laser clinics,search_console,2,0,0,8.5,True,does-skin-needling-help-acne-scarring,0.19
+bbl skin treatment cost,search_console,2,0,0,8,True,what-to-avoid-on-skin-after-treatment-in-humidity,0.19
 aqua facial laser clinic,search_console,2,0,0,6.5,True,capillary-reduction,0.18
 what does pigmentation mean,search_console,2,0,0,6.5,True,what-does-pigmentation-mean,0.18
 bbl for sun damage,search_console,1,0,0,36,True,can-bbl-treat-sun-damage-and-pigmentation,0.16
@@ -268,6 +268,7 @@ cairns cosmetic,search_console,1,0,0,75,True,dermatologist-vs-cosmetic-skin-clin
 croydon laser and skin clinic,search_console,1,0,0,57,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.16
 dead skin pores,search_console,1,0,0,96,True,breakouts-blackheads,0.16
 dermatologist in cairns,search_console,1,0,0,56,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.16
+difference between tan and pigmentation,search_console,1,0,0,77,True,pigmentation-vs-melasma,0.16
 enlarged pores on face,search_console,1,0,0,64,True,enlarged-pores,0.16
 face skin redness,search_console,1,0,0,30,True,bbl,0.16
 fractional rf laser machine,search_console,1,0,0,34,True,fractional-rf,0.16
@@ -294,6 +295,7 @@ pink skin treatment,search_console,1,0,0,89,True,what-to-avoid-on-skin-after-tre
 professional skin treatments,search_console,1,0,0,64,True,cosmetic-grade-facials,0.16
 redness and,search_console,1,0,0,86,True,redness-rosacea,0.16
 redness to skin,search_console,1,0,0,47,True,bbl,0.16
+rejuran s,search_console,1,0,0,82,True,what-is-rejuran,0.16
 rejuran scar treatment,search_console,1,0,0,65,True,rejuran,0.16
 rejuran treatments,search_console,1,0,0,55,True,rejuran,0.16
 rf fractional machine,search_console,1,0,0,44,True,fractional-rf,0.16
@@ -301,6 +303,7 @@ rosacea and redness,search_console,1,0,0,90,True,redness-rosacea,0.16
 rosacea facial redness,search_console,1,0,0,99,True,redness-rosacea,0.16
 skin alert cairns,search_console,1,0,0,37,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.16
 skin doctors cairns,search_console,1,0,0,77,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.16
+skin pigmentation removal austral,search_console,1,0,0,44,True,is-laser-hair-removal-safe-on-tanned-skin,0.16
 skin pigmentation treatment,search_console,1,0,0,96,True,bbl,0.16
 skin redness on cheeks,search_console,1,0,0,98,True,dilated-capillaries,0.16
 skin treatments earlville,search_console,1,0,0,65,True,cosmetic-grade-facials,0.16
@@ -327,6 +330,7 @@ bbl and kleresca treatments for rosacea and redness. in 2026,search_console,2,0,
 pigmentation removal treatment,search_console,1,0,0,23,True,can-i-get-pigmentation-treatment-with-a-tan,0.14
 bbl for pigmentation,search_console,1,0,0,21,True,can-bbl-treat-sun-damage-and-pigmentation,0.13
 cairns skin doctors,search_console,1,0,0,21,True,dermatologist-vs-cosmetic-skin-clinic-cairns,0.13
+rejuran face,search_console,1,0,0,19,True,rejuran,0.13
 melasma on face,search_console,1,0,0,18,True,melasma,0.12
 acne scar treatment gold coast,search_console,1,0,0,17,True,led-light-therapy,0.12
 aquafacial co to jest,search_console,1,0,0,16,True,aquafacial,0.12
@@ -348,8 +352,8 @@ bbl skin laser,search_console,1,0,0,9,True,is-laser-hair-removal-safe-on-tanned-
 skin bbl treatment,search_console,1,0,0,9,True,what-to-avoid-on-skin-after-treatment-in-humidity,0.1
 skin problem melasma,search_console,1,0,0,8,True,melasma,0.09
 is rejuran good,search_console,1,0,0,7,True,rejuran,0.09
+kleresca rosacea,search_console,1,0,0,7,True,what-is-kleresca-and-how-does-it-help-rosacea,0.09
 aqua microdermabrasion,search_console,1,0,0,6,True,microdermabrasion,0.09
-bbl skin treatment cost,search_console,1,0,0,6,True,what-to-avoid-on-skin-after-treatment-in-humidity,0.09
 blackheads sensitive skin,search_console,1,0,0,6,True,breakouts-blackheads,0.09
 perioral pigmentation causes,search_console,1,0,0,6,True,what-causes-pigmentation-around-the-mouth,0.09
 skin fading,search_console,1,0,0,6,True,pigmentation-removal,0.09
