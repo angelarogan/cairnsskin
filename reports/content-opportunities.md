@@ -1,20 +1,20 @@
-# Content opportunities: 2026-12-29
+# Content opportunities: 2026-12-30
 
-372 queries analysed, 133 not yet covered by existing content.
+379 queries analysed, 137 not yet covered by existing content.
 
 ## Top opportunities
 
 | Query | Source | Impressions | Position | Score |
 |---|---|---:|---:|---:|
-| bbl treatment | search_console | 79 | 71.3 | 126.4 |
-| bbl laser | search_console | 73 | 72.4 | 116.8 |
+| bbl treatment | search_console | 83 | 71.2 | 132.8 |
+| bbl laser | search_console | 77 | 72.5 | 123.2 |
 | facial cairns | search_console | 53 | 76.1 | 84.8 |
-| dermaplaning cairns | search_console | 46 | 54.3 | 73.6 |
+| dermaplaning cairns | search_console | 47 | 54.3 | 75.2 |
 | bbl facial | search_console | 37 | 43.4 | 59.2 |
-| bbl skin therapy | search_console | 28 | 74.9 | 44.8 |
+| bbl skin therapy | search_console | 30 | 74.5 | 48.0 |
+| bbl treatments | search_console | 25 | 80.6 | 40.0 |
 | laser clinics cairns | search_console | 23 | 44.0 | 36.8 |
-| bbl treatments | search_console | 20 | 83.2 | 32.0 |
-| microneedling cairns | search_console | 23 | 21.9 | 31.2 |
+| microneedling cairns | search_console | 24 | 21.9 | 32.5 |
 | bbl skin rejuvenation | search_console | 17 | 80.5 | 27.2 |
 | 07 4015 2917 | search_console | 32 | 3.8 | 26.1 |
 | aqua facial | search_console | 20 | 17.1 | 24.2 |
@@ -31,23 +31,23 @@
 
 | Query | Matched page |
 |---|---|
-| rejuran treatment | rejuran |
 | skin needling cairns | skin-needling |
+| rejuran treatment | rejuran |
 | skin treatment cairns | what-to-avoid-on-skin-after-treatment-in-humidity |
 | skin needling benefits | skin-needling |
 | skin care cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | skin care centre cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
-| aquafacial | aquafacial-vs-microdermabrasion |
 | skin treatments | cosmetic-grade-facials |
+| aquafacial | aquafacial-vs-microdermabrasion |
 | benefits of skin needling | skin-needling |
 | rejuran injection | rejuran |
-| rejuran cairns | rejuran |
 | bbl skin treatment | what-to-avoid-on-skin-after-treatment-in-humidity |
+| rejuran cairns | rejuran |
 | skin needling for acne | does-skin-needling-help-acne-scarring |
-| rejuran for skin texture | what-is-rejuran |
 | bbl laser treatment | capillary-reduction |
+| rejuran for skin texture | what-is-rejuran |
 | fractional rf laser device | fractional-rf |
 | what is skin needling | dermatologist-vs-cosmetic-skin-clinic-cairns |
 | scar treatment cairns | what-to-avoid-on-skin-after-treatment-in-humidity |
-| skin treatments cairns | dermatologist-vs-cosmetic-skin-clinic-cairns |
-| cairns clear skin | dermatologist-vs-cosmetic-skin-clinic-cairns |
+| bbl light treatment | bbl |
+| bbl therapy | led-light-therapy |
